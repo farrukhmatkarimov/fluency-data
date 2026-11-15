@@ -1,0 +1,24 @@
+[
+  {
+    "id": "remote_001",
+    "level": "IELTS Part 2",
+    "title": "Describe a successful small business you know",
+    "bulletPoints": [
+      "What the business is and where it is located",
+      "Who runs it and what they do",
+      "Explain why you think it is successful"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_002",
+    "level": "C1",
+    "title": "The role of renewable energy in the future",
+    "bulletPoints": [
+      "Why current energy sources are unsustainable",
+      "The main obstacles to adopting green energy",
+      "How governments can encourage this transition"
+    ],
+    "isPremium": true
+  }
+]
