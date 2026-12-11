@@ -2,23 +2,948 @@
   {
     "id": "remote_001",
     "level": "IELTS Part 2",
-    "title": "Describe a successful small business you know",
+    "title": "Describe a person you only met once recently and want to know more about",
     "bulletPoints": [
-      "What the business is and where it is located",
-      "Who runs it and what they do",
-      "Explain why you think it is successful"
+      "Who he/she is",
+      "When and where you met him/her",
+      "Why you want to know more about him/her",
+      "And explain how you feel about him/her"
     ],
     "isPremium": false
   },
   {
     "id": "remote_002",
-    "level": "C1",
-    "title": "The role of renewable energy in the future",
+    "level": "IELTS Part 2",
+    "title": "Describe a person who learns history and loves history",
     "bulletPoints": [
-      "Why current energy sources are unsustainable",
-      "The main obstacles to adopting green energy",
-      "How governments can encourage this transition"
+      "Who this person is",
+      "How he/she learns history",
+      "Why he/she loves history",
+      "And explain how you feel about him/her"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_003",
+    "level": "IELTS Part 2",
+    "title": "Describe a person who is good at making things by hand",
+    "bulletPoints": [
+      "Who this person is",
+      "What he/she makes",
+      "What materials or technologies he/she uses",
+      "And explain why you think this person is good at making things by hand"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_004",
+    "level": "IELTS Part 2",
+    "title": "Describe a person you know who is very organized",
+    "bulletPoints": [
+      "Who this person is",
+      "What this person usually does to stay organized",
+      "In what situations you have noticed this quality",
+      "And explain why you think being organized is important to him/her"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_005",
+    "level": "IELTS Part 2",
+    "title": "Describe a person you know who really likes taking photos",
+    "bulletPoints": [
+      "Who the person is",
+      "When and how you got to know him/her",
+      "Where he/she takes photos",
+      "And explain how you feel about him/her"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_006",
+    "level": "IELTS Part 2",
+    "title": "Describe a happy person you know",
+    "bulletPoints": [
+      "Who this person is",
+      "What he/she is like",
+      "How he/she shows happiness",
+      "And explain why you think he/she is a happy person"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_007",
+    "level": "IELTS Part 2",
+    "title": "Describe a person whose health and fitness you have helped to improve",
+    "bulletPoints": [
+      "Who this person was",
+      "Why you helped him or her",
+      "How you helped him or her",
+      "And explain whether it was easy or difficult"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_008",
+    "level": "IELTS Part 2",
+    "title": "Describe a person you know who has healthy habits and a healthy daily routine",
+    "bulletPoints": [
+      "Who this person is",
+      "How you got to know each other",
+      "What this person does to keep this lifestyle",
+      "And explain how you feel about this person"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_009",
+    "level": "IELTS Part 2",
+    "title": "Describe a person who taught you a new skill",
+    "bulletPoints": [
+      "Who this person was",
+      "What the skill was",
+      "How you learned it / how this person taught you",
+      "And explain how you felt about this person / learning the skill"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_010",
+    "level": "IELTS Part 2",
+    "title": "Describe a person you know who did something difficult and was successful",
+    "bulletPoints": [
+      "Who this person is",
+      "What difficult thing this person did",
+      "Why this person was successful",
+      "And explain how you feel about this person"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_011",
+    "level": "IELTS Part 2",
+    "title": "Describe a popular person",
+    "bulletPoints": [
+      "Who this person is",
+      "What kind of person he/she is",
+      "When you normally see him/her",
+      "And explain why you think this person is popular"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_012",
+    "level": "IELTS Part 2",
+    "title": "Describe a famous person in your local area",
+    "bulletPoints": [
+      "Who this person is",
+      "What he/she has done",
+      "Why he/she is popular",
+      "And explain how you feel about this person"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_013",
+    "level": "IELTS Part 2",
+    "title": "Describe a successful sportsperson you admire",
+    "bulletPoints": [
+      "Who he/she is",
+      "What you know about him/her",
+      "What he/she is like in real life",
+      "What achievement he/she has made",
+      "And explain why you admire him/her"
     ],
     "isPremium": true
+  },
+  {
+    "id": "remote_014",
+    "level": "IELTS Part 2",
+    "title": "Describe someone who is older than you that you admire",
+    "bulletPoints": [
+      "Who this person is",
+      "How you knew this person",
+      "What kinds of things you like to do together",
+      "And explain how you feel about this person"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_015",
+    "level": "IELTS Part 2",
+    "title": "Describe a city that you have been to and would like to visit again",
+    "bulletPoints": [
+      "When you visited it",
+      "What you did there",
+      "What it was like",
+      "And explain why you would like to visit it again"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_016",
+    "level": "IELTS Part 2",
+    "title": "Describe a natural place in your city that you enjoy visiting",
+    "bulletPoints": [
+      "Where it is",
+      "What it is like",
+      "How often you go there",
+      "Who you often go there with",
+      "And explain why you enjoy visiting there"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_017",
+    "level": "IELTS Part 2",
+    "title": "Describe somewhere near a natural place that you have been to",
+    "bulletPoints": [
+      "Where this place is",
+      "Who you went there with",
+      "Why you went there",
+      "And explain how you feel about the place"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_018",
+    "level": "IELTS Part 2",
+    "title": "Describe a public building you enjoy visiting",
+    "bulletPoints": [
+      "Where it is",
+      "How you knew it",
+      "What it looks like",
+      "And explain why you enjoy visiting it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_019",
+    "level": "IELTS Part 2",
+    "title": "Describe a crowded place you went to",
+    "bulletPoints": [
+      "Where it was",
+      "When you went there",
+      "Who you went there with",
+      "What you did there",
+      "And explain how you felt about it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_020",
+    "level": "IELTS Part 2",
+    "title": "Describe a noisy place you have been to",
+    "bulletPoints": [
+      "Where it is",
+      "When you went there",
+      "What you did there",
+      "And explain why you feel it is a noisy place"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_021",
+    "level": "IELTS Part 2",
+    "title": "Describe an occasion when you lost something in public",
+    "bulletPoints": [
+      "What you lost",
+      "When and where you lost it",
+      "What you did to find it",
+      "And explain how you felt about it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_022",
+    "level": "IELTS Part 2",
+    "title": "Describe a party for a special event that impressed you a lot",
+    "bulletPoints": [
+      "When and where it was held",
+      "What the party was held for",
+      "How many people attended it",
+      "And explain why it impressed you a lot"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_023",
+    "level": "IELTS Part 2",
+    "title": "Describe an enjoyable evening you had with your friends",
+    "bulletPoints": [
+      "When and where it was",
+      "What you did",
+      "Who you spent the evening with",
+      "And explain why it was enjoyable"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_024",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when someone talked about something you were not interested in but you kept listening",
+    "bulletPoints": [
+      "Who the person was",
+      "What he/she talked about",
+      "Why you kept listening",
+      "And explain how you felt about the experience"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_025",
+    "level": "IELTS Part 2",
+    "title": "Describe a time you watched a famous person being interviewed",
+    "bulletPoints": [
+      "Who the person was",
+      "Where you watched it",
+      "What the interview was about",
+      "And explain what you thought of it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_026",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you changed an important decision of yours",
+    "bulletPoints": [
+      "When you changed the decision",
+      "What the original decision was",
+      "Why you changed it",
+      "And explain how you felt about the experience"
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "remote_027",
+    "level": "IELTS Part 2",
+    "title": "Describe a time you made an important decision and were happy with the result",
+    "bulletPoints": [
+      "What the decision was",
+      "Why you made the decision",
+      "How easy it was for you to make the decision",
+      "And explain why you were happy with the result"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_028",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you received good service in a shop/store/company",
+    "bulletPoints": [
+      "Where the shop is",
+      "When and why you went to the shop",
+      "What service you received from the staff",
+      "And explain how you felt about the service"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_029",
+    "level": "IELTS Part 2",
+    "title": "Describe an activity you regularly do that you think is a waste of time",
+    "bulletPoints": [
+      "What it is",
+      "When and how often you usually do it",
+      "Why you do it / why you think it wastes your time",
+      "And explain whether you would like to stop doing it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_030",
+    "level": "IELTS Part 2",
+    "title": "Describe a short trip you often take but do not like",
+    "bulletPoints": [
+      "Where you go",
+      "When you go there",
+      "Why you go there",
+      "And explain why you do not like the trip"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_031",
+    "level": "IELTS Part 2",
+    "title": "Describe a time you saved money to buy something special",
+    "bulletPoints": [
+      "What you wanted to buy",
+      "Why you wanted to buy it",
+      "How long it took you to save enough money",
+      "And explain how you felt after buying it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_032",
+    "level": "IELTS Part 2",
+    "title": "Describe a time you helped someone solve problems",
+    "bulletPoints": [
+      "When it was",
+      "Who you helped",
+      "What problem you solved",
+      "And explain how you felt about this experience"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_033",
+    "level": "IELTS Part 2",
+    "title": "Describe a way/change that helps you save a lot of time",
+    "bulletPoints": [
+      "What it is",
+      "How you implement it",
+      "How difficult it is",
+      "And explain how you feel about the way/change"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_034",
+    "level": "IELTS Part 2",
+    "title": "Describe a gift you would like to buy for your friend",
+    "bulletPoints": [
+      "How you knew your friend",
+      "How long you have known him/her",
+      "How you would choose a gift for him/her",
+      "And explain why you would choose that gift for him/her"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_035",
+    "level": "IELTS Part 2",
+    "title": "Describe a book you read that made you happy",
+    "bulletPoints": [
+      "What the book is and what it is about",
+      "Why you read it",
+      "Why you find it exciting or why it made you happy"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_036",
+    "level": "IELTS Part 2",
+    "title": "Describe a course that impressed you a lot",
+    "bulletPoints": [
+      "What the course was about",
+      "Where you took the course",
+      "What you did during the course",
+      "And explain why it impressed you a lot"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_037",
+    "level": "IELTS Part 2",
+    "title": "Describe your least favourite movie",
+    "bulletPoints": [
+      "When you watched it",
+      "Where you watched it",
+      "What it was about",
+      "And explain why it is your least favourite movie"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_038",
+    "level": "IELTS Part 2",
+    "title": "Describe a new skill you learned when you were a child",
+    "bulletPoints": [
+      "What the skill was",
+      "Who taught you this skill",
+      "How you learned it",
+      "And explain how you felt about learning the skill"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_039",
+    "level": "IELTS Part 2",
+    "title": "Describe a person who is good at learning and speaking new languages",
+    "bulletPoints": [
+      "How you got to know him/her",
+      "How he/she learns a new language",
+      "What languages he/she can speak",
+      "And explain how you feel about him/her"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_040",
+    "level": "IELTS Part 2",
+    "title": "Describe a person you know who would like to choose a career in the medical field",
+    "bulletPoints": [
+      "When you knew him/her",
+      "When he/she started to think about that",
+      "What he/she would like to do",
+      "And explain why he/she would like to choose this career"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_041",
+    "level": "IELTS Part 2",
+    "title": "Describe a person you know who has a successful business",
+    "bulletPoints": [
+      "Who this person is",
+      "How you got to know him/her",
+      "Why and how he/she started the business",
+      "What business he/she does",
+      "And explain why you think the business is successful"
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "remote_042",
+    "level": "IELTS Part 2",
+    "title": "Describe a person who loves to grow plants at home or in the garden",
+    "bulletPoints": [
+      "Who this person is",
+      "What plants/vegetables he/she grows",
+      "How he/she grows the plants/vegetables",
+      "And explain why he/she loves growing plants/vegetables"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_043",
+    "level": "IELTS Part 2",
+    "title": "Describe a friend from your childhood",
+    "bulletPoints": [
+      "Who he/she is",
+      "Where and how you met each other",
+      "What you often did together",
+      "And explain what made you like him/her"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_044",
+    "level": "IELTS Part 2",
+    "title": "Describe a person who works in a successful company",
+    "bulletPoints": [
+      "Who he/she is",
+      "What he/she does in the company",
+      "What business the company does",
+      "And explain why you think it is a successful company"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_045",
+    "level": "IELTS Part 2",
+    "title": "Describe a tall building you like or dislike",
+    "bulletPoints": [
+      "What it is used for",
+      "Where it is",
+      "What it looks like",
+      "And explain why you like/dislike it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_046",
+    "level": "IELTS Part 2",
+    "title": "Describe a boring place",
+    "bulletPoints": [
+      "Where it is",
+      "Who you went there with",
+      "What you did there",
+      "And explain why you think it is a boring place"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_047",
+    "level": "IELTS Part 2",
+    "title": "Describe a home that you like to visit but do not want to live in",
+    "bulletPoints": [
+      "Where it is",
+      "What it is like",
+      "Why you like to visit it",
+      "And explain why you would not like to live there"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_048",
+    "level": "IELTS Part 2",
+    "title": "Describe an important river/lake in your country",
+    "bulletPoints": [
+      "Where it is located",
+      "How big/long it is",
+      "What it looks like",
+      "And explain why it is important"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_049",
+    "level": "IELTS Part 2",
+    "title": "Describe a place you have travelled to that you would like to recommend to others",
+    "bulletPoints": [
+      "What it is",
+      "Where it is",
+      "What you saw and did there",
+      "And explain why you would like to recommend it to others"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_050",
+    "level": "IELTS Part 2",
+    "title": "Describe a place you would like to visit in your free time",
+    "bulletPoints": [
+      "Where it is",
+      "What you will do there",
+      "How long you will stay there",
+      "And explain why you would like to visit it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_051",
+    "level": "IELTS Part 2",
+    "title": "Describe a live sports event you watched and liked",
+    "bulletPoints": [
+      "What it was",
+      "When and where you watched it",
+      "Who you watched it with",
+      "And explain why you liked it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_052",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you worked in a group",
+    "bulletPoints": [
+      "What you did",
+      "Who you worked with",
+      "What problems you faced",
+      "And explain why you worked in the group"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_053",
+    "level": "IELTS Part 2",
+    "title": "Describe a plan that you had to change recently",
+    "bulletPoints": [
+      "When this happened",
+      "What made you change the plan",
+      "What the new plan was",
+      "And how you felt about the change"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_054",
+    "level": "IELTS Part 2",
+    "title": "Describe an important decision that you made",
+    "bulletPoints": [
+      "What the decision was",
+      "How you made your decision",
+      "What the results of the decision were",
+      "And explain why it was important"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_055",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you were stuck in a traffic jam for a very long time",
+    "bulletPoints": [
+      "When it happened",
+      "Where you were stuck",
+      "What you did while waiting",
+      "And explain how you felt in the traffic jam"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_056",
+    "level": "IELTS Part 2",
+    "title": "Describe a special day out that cost you little money / didn't cost you much",
+    "bulletPoints": [
+      "When the day was",
+      "Where you went",
+      "How much you spent",
+      "And explain how you feel about the day"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_057",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you organized a happy event successfully",
+    "bulletPoints": [
+      "What the event was",
+      "How you prepared for it",
+      "Who helped you to organize it",
+      "And explain why you think it was a successful event"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_058",
+    "level": "IELTS Part 2",
+    "title": "Describe a thing you did to learn another language",
+    "bulletPoints": [
+      "What language you learned",
+      "What you did",
+      "How it helped you learn the language",
+      "And how you felt about it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_059",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you got up early",
+    "bulletPoints": [
+      "When it was",
+      "What you did",
+      "Why you got up early",
+      "And how you felt about it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_060",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+    "bulletPoints": [
+      "Who you sent it to",
+      "What the message/email was about",
+      "Whether you finally received the reply",
+      "And explain how you felt about the experience"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_061",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you changed your opinion",
+    "bulletPoints": [
+      "What the original opinion was",
+      "Why you changed it",
+      "When it was",
+      "And explain how you felt about it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_062",
+    "level": "IELTS Part 2",
+    "title": "Describe a challenging technological problem you faced",
+    "bulletPoints": [
+      "What the problem was",
+      "When and where you faced it",
+      "How challenging it was",
+      "And explain how you solved it"
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "remote_063",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you had a problem with using an electronic device",
+    "bulletPoints": [
+      "When it happened",
+      "Where it happened",
+      "What the problem was",
+      "And explain how you solved the problem at last"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_064",
+    "level": "IELTS Part 2",
+    "title": "Describe a law on environmental protection",
+    "bulletPoints": [
+      "What it is",
+      "How you first learned about it",
+      "Who benefits from it",
+      "And explain how you feel about this law"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_065",
+    "level": "IELTS Part 2",
+    "title": "Describe a new law you would like to introduce in your country",
+    "bulletPoints": [
+      "What law it is",
+      "What changes this law brings",
+      "Whether this new law will be popular",
+      "How you came up with the new law",
+      "And explain how you feel about this new law"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_066",
+    "level": "IELTS Part 2",
+    "title": "Describe a long-term goal/ambition you would like to achieve",
+    "bulletPoints": [
+      "How long you have had this goal/ambition",
+      "What it is",
+      "How you will achieve it",
+      "And explain why you set it"
+    ],
+    "isPremium": true
+  },
+  {
+    "id": "remote_067",
+    "level": "IELTS Part 2",
+    "title": "Describe a story/book with animals in it",
+    "bulletPoints": [
+      "What animals are in it",
+      "What the story/book is about",
+      "Why you read the story/book",
+      "And explain what you think of this story/book"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_068",
+    "level": "IELTS Part 2",
+    "title": "Describe an advertisement with a famous person in it",
+    "bulletPoints": [
+      "What it is",
+      "Who the person is",
+      "Where you can see it",
+      "What the advertisement is about",
+      "And explain how you feel about the advertisement"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_069",
+    "level": "IELTS Part 2",
+    "title": "Describe a food that people eat on special occasions/events",
+    "bulletPoints": [
+      "What it is",
+      "What the special event/occasion is",
+      "How it is cooked/made",
+      "And explain why people eat it on that special occasion/event"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_070",
+    "level": "IELTS Part 2",
+    "title": "Describe a special cake you received from others",
+    "bulletPoints": [
+      "When it happened",
+      "Where it happened",
+      "Who you got the cake from",
+      "And explain why it's a special cake"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_071",
+    "level": "IELTS Part 2",
+    "title": "Describe an interesting video",
+    "bulletPoints": [
+      "When and where you watched it",
+      "What it is about",
+      "Why you watched it",
+      "And explain how you feel about it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_072",
+    "level": "IELTS Part 2",
+    "title": "Describe a piece of local news that people are interested in",
+    "bulletPoints": [
+      "What it was about",
+      "Where you saw/heard or read about it",
+      "Who was involved",
+      "And explain why people were interested in it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_073",
+    "level": "IELTS Part 2",
+    "title": "Describe a city you would recommend as a nice place to live",
+    "bulletPoints": [
+      "What it is / Where it is",
+      "What you know about this place",
+      "And explain why you recommend it as a nice place to live"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_074",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when you waited for something special",
+    "bulletPoints": [
+      "What this special thing was",
+      "Why you had to wait for it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_075",
+    "level": "IELTS Part 2",
+    "title": "Describe a holiday you went on and would recommend",
+    "bulletPoints": [
+      "Where you went and when",
+      "Who you went with",
+      "What you did there",
+      "And explain why you would recommend it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_076",
+    "level": "IELTS Part 2",
+    "title": "Describe your favorite city that you have visited",
+    "bulletPoints": [
+      "Where it is / How you knew it",
+      "When you visited it",
+      "And explain why it is your favourite city"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_077",
+    "level": "IELTS Part 2",
+    "title": "Describe a time when a person did something to help you solve a problem",
+    "bulletPoints": [
+      "Who the person is",
+      "What the problem was",
+      "How he/she helped you",
+      "And explain how you felt about the experience"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_078",
+    "level": "IELTS Part 2",
+    "title": "Describe something that was broken in your home and then repaired",
+    "bulletPoints": [
+      "What thing broke / Why this thing broke",
+      "What you did to try to repair it",
+      "And explain how successful you were at trying to repair it"
+    ],
+    "isPremium": false
+  },
+  {
+    "id": "remote_079",
+    "level": "IELTS Part 2",
+    "title": "Describe a TV show/online program you have watched recently",
+    "bulletPoints": [
+      "What it is / What it is about",
+      "How often you watch it",
+      "And explain how you feel about it"
+    ],
+    "isPremium": false
   }
 ]
